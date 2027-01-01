@@ -151,6 +151,7 @@ This axis covers persistent changes that affect later tasks: evolving prompts, m
 - [Voyager](https://arxiv.org/abs/2305.16291) (2023; arXiv preprint) [Code](https://github.com/minedojo/voyager) [Project](https://voyager.minedojo.org/)
 - [A-Mem: Agentic Memory for LLM Agents](https://arxiv.org/abs/2502.12110) (2025; arXiv preprint)
 - [Self-Challenging Language Model Agents](https://arxiv.org/abs/2506.01716) (2025; arXiv preprint)
+- [Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction](https://arxiv.org/abs/2611.10439) (2026; arXiv preprint)
 
 </details>
 
